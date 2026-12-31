@@ -20,6 +20,7 @@ video {
   display: block;
   object-fit: contain;
   background: #000;
+  pointer-events: none;
 }
 
 @media (max-width: 768px) {
